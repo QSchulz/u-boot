@@ -1157,6 +1157,9 @@ config SPL_NET
 	  the network stack uses a number of environment variables. See also
 	  SPL_ETH.
 
+config SPL_NET_LEGACY
+	def_bool y if SPL_NET
+
 config SPL_NET_VCI_STRING
 	string "BOOTP Vendor Class Identifier string sent by SPL"
 	depends on SPL_NET

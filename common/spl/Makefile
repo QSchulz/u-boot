@@ -21,7 +21,7 @@ obj-$(CONFIG_$(PHASE_)NAND_SUPPORT) += spl_nand.o
 obj-$(CONFIG_$(PHASE_)ONENAND_SUPPORT) += spl_onenand.o
 endif
 obj-$(CONFIG_$(PHASE_)UBI) += spl_ubi.o
-obj-$(CONFIG_$(PHASE_)NET) += spl_net.o
+obj-$(CONFIG_$(PHASE_)NET_LEGACY) += spl_net.o
 obj-$(CONFIG_$(PHASE_)MMC) += spl_mmc.o
 obj-$(CONFIG_$(PHASE_)ATF) += spl_atf.o
 obj-$(CONFIG_$(PHASE_)OPTEE_IMAGE) += spl_optee.o
